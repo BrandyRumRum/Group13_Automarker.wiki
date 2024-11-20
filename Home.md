@@ -83,7 +83,8 @@ This pattern is implemented within the code of the BaseEvaluation via the notify
 
 
 # **TESTING AND EVALUATION**
-##Test Cases
+## Test Cases
+
 For testing of the implementation of OOP Judge, three test submissions were sourced. They were placed into the judge system and the programs were executed. These submissions fell into three different test cases.
 
 * **Most Accurate:** The results from this test are expected to achieve the highest level of precision, with the majority of test cases passing successfully. This indicates a well-functioning implementation that closely aligns with the expected behavior.
