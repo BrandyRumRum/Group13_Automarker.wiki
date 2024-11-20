@@ -45,7 +45,7 @@ The class possesses a getEvaluator method which accepts a string parameter class
 
 ![image](https://github.com/user-attachments/assets/354d2f14-a379-44ec-8ace-7e2c0b8e2014)
 
-Benefits
+**Benefits**
 This approach maintains consistency in the evaluation process while also providing flexibility to select and instantiate the appropriate evaluator at runtime.
 
 ### Template Design Pattern
@@ -67,6 +67,13 @@ This approach ensures:
 * Flexibility to extend or modify evaluation logic in individual subclasses without changing the base code
 
 ### Observer Design Pattern
+**Overview**
+This is a behavioral design pattern that is used to form relationships between objects at runtime. It defines a one-to-many dependency between objects so when one object's state changes, all its dependents are notified and updated automatically.
+
+**Implementation**
+This pattern is implemented within the code of the BaseEvaluation via the notifyObserver method which accepts a string parameter issue. The feedback string Arraylist in this case acts as the Subject. The observers are essentially entries in this list. The entries collect notifications about issues. When an issue is detected, notifyObserver is invoked to store the issue, which mirrors the notification behaviour of the Observer Pattern.
+
+![image](https://github.com/user-attachments/assets/c7ab0c9e-e6b5-4526-b89b-055e1247b9f8)
 
 
 ## Class Diagram
@@ -76,4 +83,13 @@ This approach ensures:
 
 
 # **TESTING AND EVALUATION**
+##Test Cases
+For testing of the implementation of OOP Judge, three test submissions were sourced. They were placed into the judge system and the programs were executed. These submissions fell into three different test cases.
+
+* **Most Accurate:** The results from this test are expected to achieve the highest level of precision, with the majority of test cases passing successfully. This indicates a well-functioning implementation that closely aligns with the expected behavior.
+
+* **Partially Correct:** The results from this test are expected to show a mix of passing and failing test cases, with neither outcome significantly outweighing the other. This suggests that the implementation is partially functional but requires further refinement.
+
+* **Mostly Incorrect:** The results from this test are expected to predominantly fail, indicating significant issues in the implementation. This accuracy level highlights the need for substantial debugging and corrections.
+
 **Demo Link:** https://youtu.be/KEMwfuTNG_k?si=gfp2Xipwcp2Ubn7E 
