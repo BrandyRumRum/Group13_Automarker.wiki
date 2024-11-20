@@ -63,6 +63,7 @@ There are 4 concrete subclasses:
 * ChatBotSimulationEvaluator
 
 **Benefits**
+
 This approach ensures:
 * Flexibility to extend or modify evaluation logic in individual subclasses without changing the base code
 
@@ -79,8 +80,46 @@ This pattern is implemented within the code of the BaseEvaluation via the notify
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/61e9d98d-cace-4f77-913a-e307cb000522)
 
+
 # **IMPLEMENTATION**
 
+To successfully use the OOP Judge, the following steps can be used to run and setup the requirements.
+
+1. Download and open the Project
+
+* Download the project file ad a zip
+* Extract the zip file and open the automarker folder in your IDE of choice.
+
+2. Prepare Student Files
+
+* Ensure the student files are correctly names and zipped.
+* Place the zipped student files in A1 Files folder which can be found via the following directory:
+
+`src\main\java\project\A1_Files`
+
+**IMPORTANT**
+The students zip file **MUST** contain a parent folder which contains their assignment files. The automarker will not work otherwise.
+
+
+3. Running the AutoMarker
+
+* Locate and run the AutoMarkerMain class in your IDE. During execution, Feedback will be generated and stored
+
+4. Reviewing Feedback
+
+* After execution, a pdf file containing feedback will be generated and can be located in the Feedback folder via the following directory
+`src\main\java\project\A1_Files\Feedback`
+
+5. SetUp and Run JUnit Tests
+
+To Perform JUnit tests,
+* Open the JUnit test file and substitute the relevant information at the top of the file
+Import the following path and observe the output to see which tests pass or failed.
+`project.FName_LName_ID_A1.ChatBotPlatform;`
+
+**Key Notes**
+* Ensure all file paths are correct
+* Follow the naming conventions and the folder structure strictly for the automarker to function properly.
 
 # **TESTING AND EVALUATION**
 ## Test Cases
