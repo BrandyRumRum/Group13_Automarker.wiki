@@ -88,10 +88,7 @@ To successfully use the OOP Judge, the following steps can be used to run and se
 **2. Prepare Student Files**
 
 * Ensure the student files are correctly names and zipped.
-* Place the zipped student files in A1 Files folder which can be found via the following directory:
-
-`src\main\java\project\A1_Files`
-
+* Place the zipped student files in A1 Files folder which can be found via the following directory: `src\main\java\project\A1_Files`
 **IMPORTANT**
 The students zip file **MUST** contain a parent folder which contains their assignment files. The automarker will not work otherwise.
 
