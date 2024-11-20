@@ -13,6 +13,7 @@ Purpose:
 The purpose of this project is to design and develop an automated system in java responsible for assessing Object Oriented Programming I assignments with a focus on efficiency and accuracy.
 
 Project Scope:
+
 Outline of Software Usage
 Students will submit their assignments to the marker, who will then upload the submitted
 assignments into the system. The marker will also provide the necessary test case file that
@@ -85,12 +86,12 @@ This pattern is implemented within the code of the BaseEvaluation via the notify
 
 To successfully use the OOP Judge, the following steps can be used to run and setup the requirements.
 
-1. Download and open the Project
+**1. Download and open the Project**
 
 * Download the project file ad a zip
 * Extract the zip file and open the automarker folder in your IDE of choice.
 
-2. Prepare Student Files
+**2. Prepare Student Files**
 
 * Ensure the student files are correctly names and zipped.
 * Place the zipped student files in A1 Files folder which can be found via the following directory:
@@ -101,16 +102,16 @@ To successfully use the OOP Judge, the following steps can be used to run and se
 The students zip file **MUST** contain a parent folder which contains their assignment files. The automarker will not work otherwise.
 
 
-3. Running the AutoMarker
+**3. Running the AutoMarker**
 
 * Locate and run the AutoMarkerMain class in your IDE. During execution, Feedback will be generated and stored
 
-4. Reviewing Feedback
+**4. Reviewing Feedback**
 
 * After execution, a pdf file containing feedback will be generated and can be located in the Feedback folder via the following directory
 `src\main\java\project\A1_Files\Feedback`
 
-5. SetUp and Run JUnit Tests
+**5. SetUp and Run JUnit Tests**
 
 To Perform JUnit tests,
 * Open the JUnit test file and substitute the relevant information at the top of the file
