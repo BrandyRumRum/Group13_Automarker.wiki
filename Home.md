@@ -9,10 +9,10 @@
 * Kirsten Ramcharan
 * Lillian Charles
 
-**## Purpose:**
+## ** Purpose:**
 The purpose of this project is to design and develop an automated system in java responsible for assessing Object Oriented Programming I assignments with a focus on efficiency and accuracy.
 
-**## Project Scope:**
+## ** Project Scope:**
 Outline of Software Usage
 Students will submit their assignments to the marker, who will then upload the submitted
 assignments into the system. The marker will also provide the necessary test case file that
@@ -29,10 +29,10 @@ Software Specifications
 * After all the test cases have been executed, the system will produce a pdf document listing each test case and their result from the user’s assignment
 
 
-**# ANALYSIS**
+# **ANALYSIS**
 
-**# DESIGN**
+# **DESIGN**
 
-**# IMPLEMENTATION**
+# **IMPLEMENTATION**
 
-**# TESTING AND EVALUATION**
+# **TESTING AND EVALUATION**
