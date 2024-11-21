@@ -25,7 +25,47 @@ Software Specifications
 
 
 # **ANALYSIS**
+## Major Requirements
+### Functional
+**The automatic marking system must be able to:**
+* Parse zipped files.
+* Distinguish Java source files from other file types.
+* Test the submitted Java files using relevant test data and compare the output to expected results.
+* Produce feedback based on the comparison.
+* Generate PDF documents.
 
+### Non-Functional
+**The system should be able to:**
+* Parse the submitted files and run the test cases in reasonable timing.
+* Handle failed test cases in such a manner as to indicate the causes for failure.
+
+### Restrictions
+**The system is restricted to:**
+* Submissions written in the Java programming language, for the given Object Oriented Programming I assignment.
+
+## Use Case
+**Use Case:** Marking a Student Submission
+
+**Actors:**
+* **Primary Actor:** Marker
+* **Secondary Actor:** Automatic Marking System
+
+**Description:** This use case begins when the marker opens the automarker to input a student’s submitted assignment. If the assignment passes all or most test cases, a passing grade is noted for the submission. If the assignment passes none or less than the required amount of test cases, then a failing grade is noted for the submission.
+
+**Assumptions:**
+* The submitted file is properly named in the required format.
+* All data required for marking the submission are included in the test data or the student submission file.
+
+**Process:**
+1. The Marker launches the automatic marking system (“the system”) and inputs the name of the submitted zipped file to be marked, as well as the destination folder for the extracted files.
+2. The system checks the submission using the provided test cases.
+3. Feedback on the test case results as compared to expected results is generated and compiled into a PDF document.
+4. A check for passed test cases along with their weight for grading is carried out and a grade is assigned.
+5. The marker applies the assigned grade to the student’s assignment in the course records.
+
+## Target Students
+The automatic marking system is to be used for marking the assignments of students pursuing Object Oriented Programming I, which is a Level II course at the Undergraduate level. It is assumed that the students have a solid grasp of programming concepts and the Java programming language.
+ 
 
 # **DESIGN**
 ## Design Patterns Used:
