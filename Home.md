@@ -2,12 +2,12 @@
 
 **Title:** OOP Judge (an automated System for judging Object Oriented Programming code)
 
-Team Members:
-* Brandon Ramcharitar
-* Rajiv Ramcharan
-* Shivan Singh
-* Kirsten Ramcharan
-* Lillian Charles
+Team Members and Contribution:
+* Brandon Ramcharitar - Worked on ChatBotPlatformEvaluator, ChatBotSimulationEvaluator and FeedbackPDFGenerator
+* Rajiv Ramcharan - Worked on BaseEvaluator, EvaluatorFactory and AutoMarkerMain
+* Shivan Singh - Worked on ChatBotEvaluator and ChatBotGeneratorEvaluator
+* Kirsten Ramcharan - Worked on ZipHandler
+* Lillian Charles - Worked on JUnit Tests
 
 Purpose:
 The purpose of this project is to design and develop an automated system in java responsible for assessing Object Oriented Programming I assignments with a focus on efficiency and accuracy.
